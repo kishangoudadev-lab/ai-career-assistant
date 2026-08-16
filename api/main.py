@@ -1,4 +1,4 @@
-from fastapi import FastAPI
+from fastapi import FastAPI , HTTPException
 from pydantic import BaseModel
 
 
@@ -23,7 +23,7 @@ def add_post(user : User):
 @app.get("/get/{id}")
 def get_user(id: int):
     if id < 0 or id >= len(users):
-        return {"error": "User not found"}
+        raise HTTPException(status_code=404, detail="User not found")
     return users[id]
 
 @app.get("/list")
@@ -35,6 +35,13 @@ def delete_user(id: int):
         return {"error": "User not found"}
     deleted_user = users.pop(id)
     return {"message": "User deleted", "user": deleted_user}
+
+@app.put("/update/{id}")
+def update_user(id: int, user: User):
+    if id < 0 or id >= len(users):
+        return {"error": "User not found"}
+    users[id] = {"role": user.role, "name": user.name}
+    return {"message": "User updated", "user": users[id]}
 
 
 

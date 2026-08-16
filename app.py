@@ -9,7 +9,7 @@ def main():
             print("Chatbot: Goodbye! Have a great day!")
             break
         response = bot.respond(user_input)
-        print(response)
+        print(f"Chatbot: {response}")
         
 
 if(__name__ == "__main__"):
