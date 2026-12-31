@@ -1,0 +1,14 @@
+Answer the question from the document context only.
+
+Question:
+{question}
+
+Context:
+{context}
+
+Rules:
+- Cite source numbers such as [1].
+- If the context lacks the answer, say you cannot find it in the uploaded documents.
+- Do not invent facts.
+
+Answer:

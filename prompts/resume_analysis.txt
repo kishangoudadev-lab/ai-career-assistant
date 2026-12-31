@@ -1,0 +1,16 @@
+Analyze the resume against the job description.
+
+Resume:
+{resume}
+
+Job Description:
+{job_description}
+
+Provide:
+1. Matching skills
+2. Missing skills
+3. Relevant experience
+4. Gaps and risks
+5. Specific resume edits
+
+Use only evidence in the text. Do not invent experience. Be concise.

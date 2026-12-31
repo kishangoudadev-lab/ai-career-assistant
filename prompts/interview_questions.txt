@@ -1,0 +1,8 @@
+Create a concise interview preparation guide for this role.
+
+Role: {role}
+Skills: {skills}
+Number of questions: {count}
+
+Include technical, behavioral, and role-specific questions with short answer tips.
+Do not invent details about the candidate. Be practical and direct.
